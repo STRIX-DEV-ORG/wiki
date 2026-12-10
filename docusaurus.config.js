@@ -18,8 +18,8 @@ const config = {
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'STRIXDEV', // Usually your GitHub org/user name.
-  projectName: 'STRIXDEV Wiki', // Usually your repo name.
+  organizationName: 'STRIX-DEV-ORG', // Usually your GitHub org/user name.
+  projectName: 'wiki', // Usually your repo name.
 
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
