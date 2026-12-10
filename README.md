@@ -26,16 +26,6 @@ This command generates static content into the `build` directory and can be serv
 
 ### Deployment
 
-Using SSH:
+Pushing to `main` builds the Docusaurus site and deploys the generated `build/` directory to GitHub Pages using the workflow in `.github/workflows/deploy.yml`.
 
-```
-$ USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```
-$ GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. The Docusaurus output, rather than the repository root and its README, will then be published.
